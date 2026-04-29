@@ -1,5 +1,4 @@
-## Hi there 👋
-
+## Hola a toda la comunidad
 <!--
 **juanmtzanguiano-code/juanmtzanguiano-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
